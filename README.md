@@ -1,5 +1,7 @@
 # Audio Sleep Control
 
+[![Support me on SupportKori](https://img.shields.io/badge/Support%20me%20on-SupportKori-FFDD00?style=flat-square)](https://www.supportkori.com/tajbinkhanevan)
+
 A small GNOME app that stops your speaker output from going to sleep.
 
 Linux puts sound outputs to sleep when nothing is playing. With some speakers
